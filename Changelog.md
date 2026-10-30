@@ -1,3 +1,6 @@
+# 12.1.5-20261030-1
+* Fixed Lua error when receiving whispers in M+ (secret values) - iLib updated
+
 # 12.1.5-20261014-1
 * Updated Retail TOC to match 12.1.5
 
